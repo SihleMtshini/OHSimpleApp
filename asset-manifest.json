@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/OHSimpleApp/static/css/main.5b061a35.css",
+    "main.js": "/OHSimpleApp/static/js/main.b7229fcc.js",
+    "static/media/Gijima-Logo.jpg": "/OHSimpleApp/static/media/Gijima-Logo.ee381c9911c0a22846d1.jpg",
+    "index.html": "/OHSimpleApp/index.html",
+    "main.5b061a35.css.map": "/OHSimpleApp/static/css/main.5b061a35.css.map",
+    "main.b7229fcc.js.map": "/OHSimpleApp/static/js/main.b7229fcc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5b061a35.css",
+    "static/js/main.b7229fcc.js"
+  ]
+}
